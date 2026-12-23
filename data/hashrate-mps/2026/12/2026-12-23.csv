@@ -1,0 +1,5 @@
+pool_id,url,hashrate,miners,minpay,id,feetype,workers,income,i_blocks,blocks_nr,lastblock,lastblocktime,blocks_1000,blocks_count,hashrate_average_100_count,hashrate_average_100hashrate_average_1h,hashrate_average_7d,hashrate_average_7d_count,expected_blocks,luck
+woolypooly.com,https://woolypooly.com,1746391040000,46,0.05,37,PPLNS%0.9|SOLO%0.9,0,0,21125,1,1143547,1798007983,497,48,0,0,1839091360839.2854,168,0,0
+cedric-crispin.com,https://decred.cedric-crispin.com,1436831828936,14,0.001,36,PPLNS,0,0,24923,18,1143548,1798008074,368,42,78,0,1247354896071.0059,169,0,0
+poolpy.lol,https://dcr.poolpy.lol,0,0,-1,40,0,0,0,0,0,0,0,0,0,0,0,0,169,0,0
+suprnova.cc,https://dcr.suprnova.cc,424124842054,10,0.001,8,PPLNS,0,0,24923,19,1143544,1798005894,107,9,0,0,339165729657.1427,168,0,0
